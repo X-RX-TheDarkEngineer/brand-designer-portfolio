@@ -92,8 +92,31 @@ footer{padding:70px 0 90px;border-top:1px solid var(--line)}
 .small{font-size:.88rem;color:var(--mut)}
 #toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:99px;font-weight:700;transition:transform .25s;z-index:20}
 #toast.show{transform:translate(-50%,0)}
+/* Hover glow + color shift (electric blue accent); focus mirrors hover */
+.btn,.pill,.card,.skill-box,.embed-card,.swatch,.tab,.links a,.brand,.hero-shot img,figure img,.logo-plate{transition:box-shadow .25s ease,border-color .25s ease,background-color .25s ease,color .25s ease,transform .25s ease}
+@media(hover:hover){
+.links a:hover,.brand:hover{color:var(--acc);box-shadow:0 0 0 1px color-mix(in srgb,var(--acc) 45%,transparent),0 6px 22px -6px color-mix(in srgb,var(--acc) 65%,transparent)}
+.brand:hover{border-radius:99px;padding:6px 10px;margin:-6px -10px}
+.btn:hover{background:var(--acc);color:#fff;transform:translateY(-2px);box-shadow:0 10px 30px -8px color-mix(in srgb,var(--acc) 80%,transparent),0 0 18px -2px color-mix(in srgb,var(--acc) 55%,transparent)}
+.btn.ghost:hover{border-color:var(--acc)}
+.pill:hover,.tag:hover{border-color:var(--acc);color:var(--acc);box-shadow:0 0 16px -4px color-mix(in srgb,var(--acc) 70%,transparent)}
+.card:hover,.skill-box:hover,.embed-card:hover{border-color:color-mix(in srgb,var(--acc) 65%,var(--line));transform:translateY(-3px);box-shadow:0 16px 38px -18px color-mix(in srgb,var(--acc) 75%,transparent),0 0 22px -8px color-mix(in srgb,var(--acc) 60%,transparent)}
+.card.confessions-blue:hover{border-color:#8aa6e8;box-shadow:0 16px 38px -16px rgba(53,84,164,.85),0 0 24px -6px rgba(53,84,164,.8)}
+.hero-shot img:hover,figure img:hover,.logo-plate:hover{box-shadow:0 22px 48px -20px color-mix(in srgb,var(--acc) 70%,transparent),0 0 28px -8px color-mix(in srgb,var(--acc) 55%,transparent)}
+.tab:hover{border-color:var(--acc);color:var(--acc);box-shadow:0 0 18px -4px color-mix(in srgb,var(--acc) 70%,transparent)}
+.tab[data-t="abyss"]:hover{border-color:#3290C0;color:#3290C0;box-shadow:0 0 18px -4px rgba(50,144,192,.75)}
+.tab[data-t="gravity"]:hover{border-color:#F0630E;color:#F0630E;box-shadow:0 0 18px -4px rgba(240,99,14,.75)}
+.tab[data-t="strata"]:hover{border-color:#3E65A2;color:#3E65A2;box-shadow:0 0 18px -4px rgba(62,101,162,.75)}
+.tab[aria-selected="true"]:hover{color:var(--bg)}
+.tab[data-t="abyss"][aria-selected="true"]:hover{color:#D2E6F1}
+.tab[data-t="gravity"][aria-selected="true"]:hover{color:#fff}
+.tab[data-t="strata"][aria-selected="true"]:hover{color:#EAE2DE}
+.swatch:hover{border-color:var(--acc);transform:translateY(-2px);box-shadow:0 12px 26px -12px color-mix(in srgb,var(--acc) 80%,transparent),0 0 18px -6px color-mix(in srgb,var(--acc) 65%,transparent)}
+.embed-card .cap a:hover{color:var(--acc2);text-shadow:0 0 14px color-mix(in srgb,var(--acc) 65%,transparent)}
+}
+.btn:focus-visible,.tab:focus-visible,.swatch:focus-visible,.links a:focus-visible,.brand:focus-visible{outline:2px solid var(--acc);outline-offset:3px;box-shadow:0 0 18px -4px color-mix(in srgb,var(--acc) 70%,transparent)}
 @media(max-width:820px){.skill-boxes{grid-template-columns:repeat(2,1fr)}.grid3,.grid2,.embed-grid,.embed-grid.three{grid-template-columns:1fr}.panel.on{grid-template-columns:1fr}.swatches{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:1fr;gap:4px}.embed-box{height:500px}.links a{padding:10px 7px;font-size:.84rem}.hero{padding-top:48px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#toast{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#toast{transition:none}.btn,.pill,.card,.skill-box,.embed-card,.swatch,.tab,.links a,.brand,.hero-shot img,figure img,.logo-plate{transition:none}.btn:hover,.card:hover,.skill-box:hover,.embed-card:hover,.swatch:hover{transform:none}}
 </style></head><body>
 <nav><div class="wrap"><a class="brand" href="#top">Jake Robertson</a>
 <div class="links"><a href="#identity">Brand system</a><a href="#graphix">GraphiX</a><a href="#instruments">Product display</a><a href="#ai">AI practice</a><a href="#contact">Contact</a></div></div></nav>
@@ -255,6 +278,7 @@ footer{padding:70px 0 90px;border-top:1px solid var(--line)}
 <p class="big">Open to Brand Designer | AI Specialist opportunities.</p>
 <p class="sub">Brand systems, identity platforms and the product surfaces they live on — that's the work I want to do next, with a team that ships at scale.</p>
 <div class="foot-links">
+
 <a class="btn ghost" href="https://www.linkedin.com/in/jay-robertson-424b51268" target="_blank" rel="noopener">LinkedIn</a>
 <a class="btn ghost" href="https://www.instagram.com/syen3rgygraphix_official/" target="_blank" rel="noopener">@SyEn3rgyGraphiX_Official</a>
 <a class="btn ghost" href="https://www.instagram.com/syen3rgymusic/" target="_blank" rel="noopener">@syen3rgymusic</a>
